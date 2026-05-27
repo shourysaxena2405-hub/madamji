@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eid Mubarak Aliza ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(
+135deg,
+#090816,
+#1b1034,
+#3b0764,
+#111827
+);
+background-size:400% 400%;
+animation:bgMove 12s ease infinite;
+color:white;
+position:relative;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* Stars */
+
+.stars{
+position:absolute;
+width:100%;
+height:100%;
+}
+
+.star{
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+border-radius:50%;
+animation:twinkle 3s infinite;
+}
+
+@keyframes twinkle{
+0%,100%{opacity:.2;}
+50%{opacity:1;}
+}
+
+/* Moon */
+
+.moon{
+position:absolute;
+top:60px;
+right:90px;
+width:120px;
+height:120px;
+background:#fff1a8;
+border-radius:50%;
+box-shadow:0 0 50px #fff1a8;
+}
+
+.moon::after{
+content:'';
+position:absolute;
+top:8px;
+left:35px;
+width:115px;
+height:115px;
+background:#1b1034;
+border-radius:50%;
+}
+
+/* Card */
+
+.card{
+position:relative;
+z-index:10;
+width:90%;
+max-width:620px;
+padding:40px;
+border-radius:30px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+box-shadow:0 0 35px rgba(255,255,255,.15);
+text-align:center;
+animation:float 5s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+h1{
+font-size:3rem;
+color:#ffb3ff;
+text-shadow:0 0 20px #ff70f0;
+}
+
+h2{
+margin:10px 0 18px;
+color:#ffd6ff;
+}
+
+p{
+line-height:1.8;
+color:#ececec;
+font-size:1rem;
+}
+
+/* Buttons */
+
+button{
+margin-top:15px;
+padding:15px 35px;
+border:none;
+border-radius:40px;
+font-size:1rem;
+cursor:pointer;
+color:white;
+background:linear-gradient(
+45deg,
+#ff4fd8,
+#8b5cf6
+);
+box-shadow:0 0 20px #ff70f0;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.08);
+box-shadow:0 0 35px #ff70f0;
+}
+
+/* Hearts */
+
+.heart{
+position:absolute;
+color:#ff70c8;
+animation:rise linear infinite;
+}
+
+@keyframes rise{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+20%{opacity:1;}
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+/* Butterflies */
+
+.butterfly{
+position:absolute;
+font-size:22px;
+animation:fly linear infinite;
+}
+
+@keyframes fly{
+0%{
+transform:translate(-50px,100vh);
+}
+100%{
+transform:translate(110vw,-100px);
+}
+}
+
+/* Sparkles */
+
+.sparkle{
+position:absolute;
+animation:spark 3s linear infinite;
+}
+
+@keyframes spark{
+0%{
+opacity:0;
+transform:scale(0);
+}
+50%{
+opacity:1;
+}
+100%{
+opacity:0;
+transform:translateY(-80px) scale(1.4);
+}
+}
+
+/* Surprise */
+
+#surprise{
+display:none;
+margin-top:25px;
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+footer{
+margin-top:25px;
+font-size:.9rem;
+color:#d8b4fe;
+}
+
+/* Proposal Slide */
+
+#proposalSlide{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+display:none;
+justify-content:center;
+align-items:center;
+background:linear-gradient(
+135deg,
+#140421,
+#22083b,
+#3b0764
+);
+z-index:999;
+animation:fadeSlide .8s ease;
+}
+
+@keyframes fadeSlide{
+from{
+opacity:0;
+transform:scale(.95);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+.proposal-card{
+width:90%;
+max-width:650px;
+padding:45px;
+border-radius:35px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+box-shadow:0 0 45px rgba(255,120,240,.3);
+text-align:center;
+color:white;
+}
+
+.proposal-moon{
+font-size:55px;
+margin-bottom:20px;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+transform:scale(1);
+filter:drop-shadow(0 0 8px #fff);
+}
+to{
+transform:scale(1.08);
+filter:drop-shadow(0 0 20px #ffd6ff);
+}
+}
+
+.proposal-card h2{
+margin-top:20px;
+line-height:1.8;
+color:#ffd6ff;
+text-shadow:0 0 15px #ff8ee7;
+}
+
+.sign{
+margin-top:25px;
+color:#ffb6f5;
+font-size:1.1rem;
+}
+
+</style>
+</head>
+<body>
+
+<div class="stars"></div>
+<div class="moon"></div>
+
+<div class="card">
+
+<h1>Eid Mubarak 🌙</h1>
+<h2>For Aliza ❤️</h2>
+
+<p id="typing"></p>
+
+<button onclick="startSurprise()">
+Open Your Surprise 💌
+</button>
+
+<button onclick="openProposalSlide()">
+One More Thing 💖
+</button>
+
+<div id="surprise">
+
+🌸 Dear Aliza 🌸<br><br>
+
+May this Eid bring happiness, peace and beautiful moments into your life ✨<br><br>
+
+Some people make days beautiful…  
+and some people make life brighter ❤️<br><br>
+
+You deserve smiles, warmth and endless happy memories 🌙💖
+
+</div>
+
+<footer>
+Made with moonlight & cute chaos ✨
+</footer>
+
+</div>
+
+<!-- Proposal Slide -->
+
+<div id="proposalSlide">
+
+<div class="proposal-card">
+
+<div class="proposal-moon">🌙</div>
+
+<h1>For Aliza ❤️</h1>
+
+<p>
+Sometimes Eid brings beautiful nights,<br>
+soft lights and happy moments ✨<br><br>
+
+But somewhere between stars and smiles,<br>
+you became something very special 🌸💖<br><br>
+
+And before this little moonlit page ends...
+</p>
+
+<h2>
+Would you let me stay beside your smile<br>
+and make more beautiful memories together? 💍✨
+</h2>
+
+<p class="sign">
+— Shoury ❤️
+</p>
+
+<button onclick="closeProposal()">
+Back to Moonlight 🌙
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+/* Stars */
+
+const stars=document.querySelector('.stars');
+
+for(let i=0;i<130;i++){
+let star=document.createElement('div');
+star.classList.add('star');
+star.style.left=Math.random()*100+'%';
+star.style.top=Math.random()*100+'%';
+star.style.animationDelay=Math.random()*3+'s';
+stars.appendChild(star);
+}
+
+/* Typing */
+
+const text=
+"Eid nights are beautiful... but some people make them even more magical ✨❤️";
+
+let i=0;
+
+function typeWriter(){
+if(i<text.length){
+document.getElementById('typing').innerHTML+=text.charAt(i);
+i++;
+setTimeout(typeWriter,50);
+}
+}
+typeWriter();
+
+/* Hearts */
+
+function heart(){
+let h=document.createElement('div');
+h.classList.add('heart');
+h.innerHTML='❤';
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(15+Math.random()*20)+'px';
+h.style.animationDuration=(4+Math.random()*4)+'s';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),7000);
+}
+setInterval(heart,400);
+
+/* Butterflies */
+
+function butterfly(){
+let b=document.createElement('div');
+b.classList.add('butterfly');
+b.innerHTML='🦋';
+b.style.top=Math.random()*100+'vh';
+b.style.animationDuration=(8+Math.random()*5)+'s';
+document.body.appendChild(b);
+setTimeout(()=>b.remove(),12000);
+}
+setInterval(butterfly,2500);
+
+/* Sparkles */
+
+function sparkle(){
+let s=document.createElement('div');
+s.classList.add('sparkle');
+s.innerHTML='✨';
+s.style.left=Math.random()*100+'vw';
+s.style.top=Math.random()*100+'vh';
+document.body.appendChild(s);
+setTimeout(()=>s.remove(),3000);
+}
+setInterval(sparkle,600);
+
+/* Surprise */
+
+function startSurprise(){
+document.getElementById('surprise').style.display='block';
+}
+
+/* Proposal Slide */
+
+function openProposalSlide(){
+document.getElementById('proposalSlide').style.display='flex';
+}
+
+function closeProposal(){
+document.getElementById('proposalSlide').style.display='none';
+}
+
+</script>
+
+</body>
+</html>
